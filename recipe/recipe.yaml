@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-standard
-  version: "1.22.1"
+  version: "1.23.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_standard-${{ version }}.tar.gz
-  sha256: bdae65101ccd0297ccca3eb44106049d14f593f8b41f298948bcce7fd820e4a3
+  sha256: 2eac2244ae29f804f9b06928a3c4340aa8029bd338122f9c65b8a50d7362741d
 
 build:
   noarch: python
